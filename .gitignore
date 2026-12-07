@@ -1,0 +1,12 @@
+.pio/
+build/
+__pycache__/
+*.pyc
+*.fc32
+*.cf32
+*.npy
+*.old
+.DS_Store
+sdkconfig.*
+!sdkconfig.defaults
+!sdkconfig.esp32s3
